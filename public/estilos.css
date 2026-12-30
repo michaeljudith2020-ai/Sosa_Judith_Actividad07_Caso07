@@ -1,0 +1,33 @@
+:root { font:16px system-ui,sans-serif; color:#173140; background:#f2f6f8 }
+* { box-sizing:border-box }
+body { margin:0 }
+header { background:#174254; color:white; padding:1.25rem 0 }
+header p { color:#cce6ec; margin-top:0 }
+h1 { font-size:clamp(1.55rem,4vw,2.5rem); margin:0 }
+h2 { margin-top:0; font-size:1.25rem }
+.limite { width:min(1120px,93%); margin:auto }
+main { padding:1.25rem 0 2rem }
+section,nav,details,.error,.exito { padding:1.12rem; margin-bottom:1rem; border:1px solid #d8e4ea; border-radius:.7rem; background:white }
+nav,.campos { display:flex; gap:.75rem; flex-wrap:wrap; align-items:end }
+nav { align-items:center }
+nav span { margin-left:auto }
+a { color:#176070; font-weight:650 }
+label { display:grid; gap:.3rem }
+.acceso form { display:grid; gap:.7rem; max-width:27rem }
+input,select,button { font:inherit; padding:.5rem; border-radius:.4rem }
+input,select { border:1px solid #91a6af }
+input[type=number] { width:7.5rem }
+button { border:0; background:#176070; color:white; cursor:pointer; font-weight:650 }
+button:hover { background:#104b58 }
+.campos,summary { margin-bottom:.65rem }
+summary { cursor:pointer; font-weight:650 }
+.clave { color:#365861; overflow-wrap:anywhere }
+.error { background:#fff0ed; color:#842c22 }
+.exito { background:#e6f6ee; color:#20583e }
+.resultado { border-left:4px solid #187a65 }
+.tabla { overflow:auto }
+table { width:100%; border-collapse:collapse }
+th,td { text-align:left; padding:.55rem; border-bottom:1px solid #dce7eb }
+th { background:#edf5f7 }
+li { margin:.35rem 0 }
+.sub { margin-top:1.1rem }

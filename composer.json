@@ -1,0 +1,7 @@
+{
+    "name": "judith-sosa/actividad07-caso07",
+    "description": "Recuento de votos de una asociación",
+    "type": "project",
+    "require": {"php": ">=8.1", "ext-pdo": "*", "ext-pdo_mysql": "*", "ext-mysqli": "*"},
+    "autoload": {"psr-4": {"Escrutinio\\": "src/"}}
+}
